@@ -3,3 +3,6 @@ Welcome to the CS490_ICP_1 wiki!
 How I started this Repository:
 
 Following a tutorial in Web and Mobile Programming course at the University of Missouri - Kansas City, I have created this repository, synced it with a local repo on my laptop. 
+![](https://github.com/c-swa/CS490_ICP_1/blob/master/Documentation/RepositoryCreation.png) 
+
+I then created the two folders, Sources and Documentation as depicted above. Following their creation, I then added the *index.html* file to Sources, and pushed the commit to the origin branch. 
