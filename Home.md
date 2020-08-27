@@ -15,3 +15,6 @@ I chose PureDarwin because it's a project that I respect a lot for the work of t
 
 ![](https://github.com/c-swa/CS490_ICP_1/blob/master/Documentation/AlphaBranch.png)
 The new branch I created has been merged with the master branch to contain this image (*AlphaBranch.png*). 
+
+![](https://github.com/c-swa/CS490_ICP_1/blob/master/Documentation/WebStorm_run_html.png)
+After a final run of the index file, above is the web page displayed in FireFox.
