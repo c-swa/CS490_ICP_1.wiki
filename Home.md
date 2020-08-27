@@ -11,3 +11,6 @@ I then created the two folders, Sources and Documentation as depicted above. Fol
 
 After I created the repo, I then made a fork of the **PureDarwin** project which can be found [here](https://github.com/PureDarwin/PureDarwin)
 ![](https://github.com/c-swa/CS490_ICP_1/blob/master/Documentation/ForkedRepo.png)
+
+I chose PureDarwin because it's a project that I respect a lot for the work of the developers, yet it's still been in production for quite a while. It's an attempt to build an Operating System off the Darwin Kernel (which is what Apple's OS X and macOS are built off of). 
+
