@@ -8,3 +8,6 @@ Following a tutorial in Web and Mobile Programming course at the University of M
 I then created the two folders, Sources and Documentation as depicted above. Following their creation, I then added the *index.html* file to Sources, and pushed the commit to the origin branch. The image below is the screenshot of me using the WebStorm development environment to create the index.html file for the repo.  
 
 ![](https://github.com/c-swa/CS490_ICP_1/blob/master/Documentation/WebStorm_Index-HTML.png)
+
+After I created the repo, I then made a fork of the **PureDarwin** project which can be found [here](https://github.com/PureDarwin/PureDarwin)
+![](https://github.com/c-swa/CS490_ICP_1/blob/master/Documentation/ForkedRepo.png)
